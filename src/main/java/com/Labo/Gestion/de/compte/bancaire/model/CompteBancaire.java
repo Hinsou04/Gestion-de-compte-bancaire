@@ -26,7 +26,7 @@ public class CompteBancaire {
     private LocalDateTime dateModification;
     @PrePersist
     public void avantCreation(){
-        this.dateCreatiqqwqqqqn = LocalDateTime.now();
+        this.dateCreation = LocalDateTime.now();
         this.dateModification = LocalDateTime.now();
     }
 
